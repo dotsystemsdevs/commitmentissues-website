@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { useSearchParams } from 'next/navigation'
-import { track } from '@vercel/analytics'
+import { track } from '@/lib/analytics'
 import SubpageShell from '@/components/SubpageShell'
 
 const MONO = `var(--font-courier), system-ui, sans-serif`

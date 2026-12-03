@@ -1,7 +1,7 @@
 'use client'
 
 import { memo, useMemo, type MouseEvent } from 'react'
-import { track } from '@vercel/analytics'
+import { track } from '@/lib/analytics'
 import type { LeaderboardEntry } from '@/lib/types'
 import { HALL_OF_SHAME } from '@/lib/hallOfShame'
 import { useCandles } from '@/components/useCandles'

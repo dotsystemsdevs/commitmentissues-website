@@ -1,6 +1,6 @@
 'use client'
 
-import { track } from '@vercel/analytics'
+import { track } from '@/lib/analytics'
 import { KOFI_URL, SUNSET_DATE_LABEL } from '@/lib/support'
 
 const MONO = `var(--font-courier), system-ui, sans-serif`

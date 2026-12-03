@@ -2,7 +2,7 @@
 
 import type { CSSProperties } from 'react'
 import Link from 'next/link'
-import { track } from '@vercel/analytics'
+import { track } from '@/lib/analytics'
 import SubpageShell from '@/components/SubpageShell'
 import { HAUNTED_HALL_2026, formatDeathMonth } from '@/lib/hauntedHall2026'
 import { pickSpookyCause, hashString } from '@/lib/halloween'

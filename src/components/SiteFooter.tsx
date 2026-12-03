@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { track } from '@vercel/analytics'
+import { track } from '@/lib/analytics'
 import GitHubIcon from '@/components/GitHubIcon'
 import { KOFI_URL } from '@/lib/support'
 

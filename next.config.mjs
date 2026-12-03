@@ -20,11 +20,11 @@ const nextConfig = {
             key: 'Content-Security-Policy',
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://va.vercel-scripts.com",
+              "script-src 'self' 'unsafe-inline' 'unsafe-eval'",
               "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
               "font-src 'self' https://fonts.gstatic.com",
               "img-src 'self' data: blob: https://img.shields.io https://avatars.githubusercontent.com",
-              "connect-src 'self' https://vitals.vercel-insights.com https://va.vercel-scripts.com",
+              "connect-src 'self' https://eu.i.posthog.com",
               "frame-ancestors 'none'",
             ].join('; '),
           },

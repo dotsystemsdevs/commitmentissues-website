@@ -3,7 +3,7 @@
 import { useRef, useState, useEffect } from 'react'
 import type React from 'react'
 import { useRouter } from 'next/navigation'
-import { track } from '@vercel/analytics'
+import { track } from '@/lib/analytics'
 import { DeathCertificate } from '@/lib/types'
 import CertificateFixed from '@/components/CertificateFixed'
 import ResurrectCard from '@/components/ResurrectCard'

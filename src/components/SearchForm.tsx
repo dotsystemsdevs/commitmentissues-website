@@ -1,7 +1,7 @@
 'use client'
 
 import { FormEvent, useState, useCallback, useEffect } from 'react'
-import { track } from '@vercel/analytics'
+import { track } from '@/lib/analytics'
 import ClickSpark from '@/components/ClickSpark'
 
 const MONO = `var(--font-courier), system-ui, sans-serif`

@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { track } from '@vercel/analytics'
+import { track } from '@/lib/analytics'
 import SubpageShell from '@/components/SubpageShell'
 import { KOFI_URL, SUNSET_DATE_LABEL } from '@/lib/support'
 

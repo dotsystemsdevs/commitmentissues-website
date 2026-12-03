@@ -4,6 +4,7 @@ import Script from 'next/script'
 import { Analytics } from '@vercel/analytics/next'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import ScannerBanner from '@/components/ScannerBanner'
+import SunsetNotice from '@/components/SunsetNotice'
 import './globals.css'
 import './halloween.css'
 import HalloweenLayer from '@/components/HalloweenLayer'
@@ -117,8 +118,7 @@ const jsonLd = {
       description: 'Independent app studio. Maker of Commitment Issues.',
       sameAs: [
         'https://github.com/dotsystemsdevs',
-        'https://x.com/stackpinehq',
-        'https://www.instagram.com/stackpinehq/',
+        'https://x.com/dianabuildsapps',
       ],
     },
   ],
@@ -138,6 +138,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className={`${spaceGrotesk.variable} ${unifraktur.variable} ${lora.variable} antialiased`}>
         <HalloweenLayer />
         <ScannerBanner />
+        <SunsetNotice />
         {children}
         <Analytics />
         <SpeedInsights />

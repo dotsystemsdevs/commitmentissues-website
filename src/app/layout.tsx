@@ -118,8 +118,7 @@ const jsonLd = {
       description: 'Independent app studio. Maker of Commitment Issues.',
       sameAs: [
         'https://github.com/dotsystemsdevs',
-        'https://x.com/stackpinehq',
-        'https://www.instagram.com/stackpinehq/',
+        'https://x.com/dianabuildsapps',
       ],
     },
   ],

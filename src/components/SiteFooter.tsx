@@ -17,16 +17,6 @@ function XIcon({ size = 13 }: { size?: number }) {
   )
 }
 
-function InstagramIcon({ size = 13 }: { size?: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-      <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-    </svg>
-  )
-}
-
 export default function SiteFooter({ compact = false }: SiteFooterProps) {
   return (
     <footer className={`site-footer${compact ? ' site-footer--compact' : ''}`}>
@@ -43,7 +33,7 @@ export default function SiteFooter({ compact = false }: SiteFooterProps) {
           <Link href="/haunted-hall" className="footer-link">Haunted Hall</Link>
           <span className="footer-sep" aria-hidden>·</span>
           <a
-            href="https://github.com/dotsystemsdevs/commitmentissues"
+            href="https://github.com/dotsystemsdevs/commitmentissues-website"
             target="_blank"
             rel="noopener noreferrer"
             className="footer-link"
@@ -87,7 +77,7 @@ export default function SiteFooter({ compact = false }: SiteFooterProps) {
 
         <div className="footer-group footer-group--socials">
           <a
-            href="https://x.com/stackpinehq"
+            href="https://x.com/dianabuildsapps"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Follow on X"
@@ -96,17 +86,6 @@ export default function SiteFooter({ compact = false }: SiteFooterProps) {
             className="footer-link footer-link--icon"
           >
             <XIcon size={14} />
-          </a>
-          <a
-            href="https://www.instagram.com/stackpinehq/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Follow on Instagram"
-            title="Follow on Instagram"
-            onClick={() => track('social_clicked', { platform: 'instagram', from: 'footer' })}
-            className="footer-link footer-link--icon"
-          >
-            <InstagramIcon size={15} />
           </a>
         </div>
       </nav>

@@ -121,7 +121,7 @@ export default function PricingContent() {
             </p>
             {github && (
               <a
-                href="https://github.com/dotsystemsdevs/commitmentissues"
+                href="https://github.com/dotsystemsdevs/commitmentissues-website"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="subpage-faq-cta"

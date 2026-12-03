@@ -36,8 +36,8 @@ export default function SunsetNotice() {
         textAlign: 'right',
       }}
     >
-      <span>Closing {SUNSET_DATE_LABEL}</span>
-      <span style={{ color: 'var(--c-ink-2)', textDecoration: 'underline' }}>Keep it alive</span>
+      <span>Our own funeral: {SUNSET_DATE_LABEL}</span>
+      <span style={{ color: 'var(--c-ink-2)', textDecoration: 'underline' }}>Keep us alive</span>
     </a>
   )
 }

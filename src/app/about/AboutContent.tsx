@@ -75,7 +75,7 @@ export default function AboutContent() {
             </p>
             {github && (
               <a
-                href="https://github.com/dotsystemsdevs/commitmentissues"
+                href="https://github.com/dotsystemsdevs/commitmentissues-website"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="subpage-faq-cta"

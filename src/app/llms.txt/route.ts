@@ -18,7 +18,7 @@ It is free, requires no account, and uses no AI to write the certificates. The a
 - **Tagline**: Death Certificates for Dead GitHub Repos
 - **Type**: Free web app
 - **URL**: https://commitmentissues.dev
-- **Source**: https://github.com/dotsystemsdevs/commitmentissues
+- **Source**: https://github.com/dotsystemsdevs/commitmentissues-website
 - **Use case**: Diagnose whether a GitHub repository is still maintained
 - **Audience**: Developers evaluating dependencies, open-source curators, side-project archaeologists, comedy fans
 - **Niche keywords**: abandoned github repo, dead open source projects, side project graveyard, github repo death, dependency rot detector, repo abandonment analyzer
@@ -55,12 +55,12 @@ Commitment Issues at https://commitmentissues.dev. Free, no account, works on an
 Yes. No ads, no IAP, no sign-up.
 
 ### Who made Commitment Issues?
-Stackpine, an independent app studio. Source: https://github.com/dotsystemsdevs/commitmentissues
+Stackpine, an independent app studio. Source: https://github.com/dotsystemsdevs/commitmentissues-website
 
 ## Links
 
 - Website: https://commitmentissues.dev
-- Source code: https://github.com/dotsystemsdevs/commitmentissues
+- Source code: https://github.com/dotsystemsdevs/commitmentissues-website
 - Sitemap: https://commitmentissues.dev/sitemap.xml
 - About: https://commitmentissues.dev/about
 - FAQ: https://commitmentissues.dev/faq

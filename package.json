@@ -22,11 +22,12 @@
     "test": "tsx --test src/lib/scoring.test.ts"
   },
   "dependencies": {
+    "@opennextjs/cloudflare": "^1.20.19",
     "@upstash/redis": "^1.37.0",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.0.0",
     "html-to-image": "^1.11.13",
-    "next": "^15.5.24",
+    "next": "^15.5.29",
     "react": "^18",
     "react-dom": "^18"
   },
@@ -39,10 +40,11 @@
     "postcss": "^8.5.26",
     "tailwindcss": "^3.4.1",
     "tsx": "^4.20.6",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.170.0"
   },
   "overrides": {
-    "postcss": "$postcss",
+    "postcss": "^8.5.26",
     "nanoid": "^3.3.18",
     "js-yaml": "^4.3.1",
     "brace-expansion": "^2.0.2",

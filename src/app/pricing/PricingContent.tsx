@@ -4,6 +4,7 @@ import { FormEvent, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { track } from '@vercel/analytics'
 import SubpageShell from '@/components/SubpageShell'
+import { KOFI_URL, SUNSET_DATE_LABEL } from '@/lib/support'
 
 const MONO = `var(--font-courier), system-ui, sans-serif`
 const VALID_USERNAME = /^[a-zA-Z0-9_.-]+$/
@@ -68,7 +69,8 @@ const SECTIONS = [
   {
     id: 'how-we-survive',
     heading: 'How We Stay Alive',
-    body: 'Commitment Issues is built and maintained by Stackpine, an indie studio that funds this work from other projects. Fork it, share it, or open a pull request with new famous casualties.',
+    body: `Commitment Issues is free, built and maintained by one indie developer at Stackpine. Without tips, the site gets its own death certificate on ${SUNSET_DATE_LABEL}, when the domain expires. Fork it, share it, or keep the morgue open with a coffee.`,
+    kofi: true,
   },
 ]
 
@@ -108,7 +110,7 @@ export default function PricingContent() {
       microcopy={null}
     >
       <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-        {SECTIONS.map(({ id, heading, body, github }) => (
+        {SECTIONS.map(({ id, heading, body, github, kofi }) => (
           <div
             key={id}
             className="record-card"
@@ -126,6 +128,18 @@ export default function PricingContent() {
                 style={{ marginTop: '14px', display: 'inline-flex' }}
               >
                 ★ View on GitHub
+              </a>
+            )}
+            {kofi && (
+              <a
+                href={KOFI_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="subpage-faq-cta"
+                style={{ marginTop: '14px', display: 'inline-flex' }}
+                onClick={() => track('kofi_clicked', { from: 'pricing' })}
+              >
+                Keep the morgue open
               </a>
             )}
           </div>

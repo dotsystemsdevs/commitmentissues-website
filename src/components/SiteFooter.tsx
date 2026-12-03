@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { track } from '@vercel/analytics'
 import GitHubIcon from '@/components/GitHubIcon'
+import { KOFI_URL } from '@/lib/support'
 
 interface SiteFooterProps {
   compact?: boolean
@@ -69,6 +70,16 @@ export default function SiteFooter({ compact = false }: SiteFooterProps) {
             onClick={() => track('pineflow_clicked', { from: 'footer' })}
           >
             Free vibe coding workflow
+          </a>
+          <span className="footer-sep" aria-hidden>·</span>
+          <a
+            href={KOFI_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-link"
+            onClick={() => track('kofi_clicked', { from: 'footer' })}
+          >
+            Keep the morgue open
           </a>
         </div>
 
